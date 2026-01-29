@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'SN Pro', sans-serif;
+}
+
+:root {
+    --box-shadow: 0px 3px 5px 0px rgba(0, 0, 0, 0.2);
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body::before {
+    content: ""; /* creates the pseudo class element but "" makes it empty */
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(#8ec5fc,#8dd3ff,#a1d8ff,#c1d2ff,#e0c3ff);
+    z-index:-1; /* places the background behind other elements */
+}
+
+.container {
+    max-width: 400px;
+    width: 100%;
+    position: relative;
+    background-color: #f0f0f0;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px #0000001a;
+    text-align: center;
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 36%;
+    width: 100%;
+    border-radius: 15px 15px 0 0;
+    background-color: #525050;
+    
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid black;
+    position: relative;
+
+}
+
+.brands {
+    margin-top: 20px;
+    font-size: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.follow-btn, .msg-btn {
+    margin-top: 20px;
+    width: 120px;
+    height: 40px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px;
+    color:aliceblue;
+    font-weight: bold;
+    background-color: #81a5f3;
+    border-radius: 8px;
+}
+    
+
+/* icon col ors & hover fx*/
+.fa-youtube {
+    color: #FF0000;
+}
+
+.fa-youtube:hover, .fa-github:hover, .fa-facebook:hover, .follow-btn:hover, .msg-btn:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.fa-youtube:active, .fa-github:active, .fa-facebook:active, .follow-btn:active, .msg-btn:active {
+    transform: translateY(0px);
+    box-shadow: var(--box-shadow);
+}
+
+.fa-github {
+    color: #333;
+}
+
+.fa-facebook {
+    color: #3b5998;
+}
+
+.details .name {
+    font-size: 24px;
+    padding-top: 15px;
+}
